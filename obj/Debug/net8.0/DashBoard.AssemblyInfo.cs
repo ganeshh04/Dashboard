@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("b387332d-c4ec-41f9-b325-0763e4dd89c0")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("DashBoard")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+da78de634ce64f20b7946909045b01e77a06bd30")]
 [assembly: System.Reflection.AssemblyProductAttribute("DashBoard")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DashBoard")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
